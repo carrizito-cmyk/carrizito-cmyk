@@ -78,7 +78,7 @@ Me muevo entre dos mundos que se complementan: la **infraestructura** que sostie
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧾 Gestor Suite</h3>
+      <h3>🧾 Gestor Documental</h3>
       <p>Plataforma web tipo SaaS que automatiza la <strong>generación y exportación a PDF de documentos comerciales</strong>.</p>
       <ul>
         <li>Firebase como backend de datos y autenticación</li>
@@ -91,7 +91,7 @@ Me muevo entre dos mundos que se complementan: la **infraestructura** que sostie
       <p><sub>🔒 Repositorio privado</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🖥️ dotfiles</h3>
+      <h3>🖥️ Entorno Fedora</h3>
       <p>Mi entorno <strong>Fedora 44</strong> documentado y automatizado de punta a punta.</p>
       <ul>
         <li>Hardening de firewall y snapshots BTRFS</li>
@@ -103,7 +103,7 @@ Me muevo entre dos mundos que se complementan: la **infraestructura** que sostie
         <code>Bash</code> <code>Linux</code> <code>Fedora</code>
       </p>
       <a href="https://github.com/carrizito-cmyk/dotfiles">
-        <img src="https://img.shields.io/badge/Ver%20en%20GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Ver dotfiles en GitHub" />
+        <img src="https://img.shields.io/badge/Ver%20en%20GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Ver Entorno Fedora en GitHub" />
       </a>
     </td>
   </tr>
