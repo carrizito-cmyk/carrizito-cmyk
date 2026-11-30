@@ -33,12 +33,10 @@
 
 Me muevo entre dos mundos que se complementan: la **infraestructura** que sostiene los servicios y el **software** que los hace útiles. Disfruto tanto dejar un rack ordenado y una red estable como automatizar ese proceso repetitivo que nadie quiere volver a hacer a mano.
 
-| | |
-|:--|:--|
-| 🎓 **Formación** | Ingeniería Informática — Universidad del Norte "Santo Tomás de Aquino" |
-| 🏢 **Hoy** | Inteligencia Empresarial en **FGF Trapani S.A.** · Infraestructura de Red & Web Content Manager en **TALDO Distribuciones** |
-| 🧭 **Enfoque** | Redes LAN/WAN · Desarrollo full stack · Automatización · Arquitectura de software |
-| 📍 **Base** | San Miguel de Tucumán, Argentina |
+- 🎓 **Formación** — Ingeniería Informática, Universidad del Norte "Santo Tomás de Aquino".
+- 🏢 **Hoy** — Inteligencia Empresarial en **FGF Trapani S.A.**; Infraestructura de Red & Web Content Manager en **TALDO Distribuciones**.
+- 🧭 **Enfoque** — Redes LAN/WAN · Desarrollo full stack · Automatización · Arquitectura de software.
+- 📍 **Base** — San Miguel de Tucumán, Argentina.
 
 ---
 
@@ -51,11 +49,12 @@ Me muevo entre dos mundos que se complementan: la **infraestructura** que sostie
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**Datos, autenticación y backend**
+**Datos, autenticación y documentos**
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Autenticación](https://img.shields.io/badge/Auth%20%26%20Roles-0F172A?style=flat-square&logo=auth0&logoColor=white)
+![Firestore](https://img.shields.io/badge/Firestore-FFA000?style=flat-square&logo=firebase&logoColor=black)
+![Auth & Roles](https://img.shields.io/badge/Auth%20%26%20Roles-0F172A?style=flat-square&logo=auth0&logoColor=white)
+![PDF](https://img.shields.io/badge/Exportaci%C3%B3n%20PDF-B30B00?style=flat-square&logo=adobeacrobatreader&logoColor=white)
 
 **Infraestructura y redes**
 
@@ -89,9 +88,7 @@ Me muevo entre dos mundos que se complementan: la **infraestructura** que sostie
       <p>
         <code>JavaScript</code> <code>Firebase</code> <code>PDF</code>
       </p>
-      <a href="https://github.com/carrizito-cmyk?tab=repositories">
-        <img src="https://img.shields.io/badge/Ver%20en%20GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Ver Gestor Suite en GitHub" />
-      </a>
+      <p><sub>🔒 Repositorio privado</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🖥️ dotfiles</h3>
@@ -111,6 +108,12 @@ Me muevo entre dos mundos que se complementan: la **infraestructura** que sostie
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/carrizito-cmyk?tab=repositories">
+    <img src="https://img.shields.io/badge/Ver%20todos%20los%20repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos los repositorios" />
+  </a>
+</p>
 
 ---
 
